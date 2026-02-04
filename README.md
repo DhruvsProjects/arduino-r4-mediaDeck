@@ -5,7 +5,6 @@ A custom Arduino-based USB media controller featuring Play/Pause, Next, and Prev
 
 # Preview
 ![WhatsApp Image 2026-02-04 at 15 38 51](https://github.com/user-attachments/assets/53fd25db-9baf-4073-acca-e5c8900f2397)
-![WhatsApp Image 2026-02-04 at 15 38 51](https://github.com/user-attachments/assets/53fd25db-9baf-4073-acca-e5c8900f2397)
 
 # Features
 
@@ -21,8 +20,6 @@ A custom Arduino-based USB media controller featuring Play/Pause, Next, and Prev
 
  - Configurable time offset for different time zones
 
----
-
 # Components used 
 
  - Arduino UNO R4 WiFi
@@ -35,12 +32,8 @@ A custom Arduino-based USB media controller featuring Play/Pause, Next, and Prev
 
  - Jumper wires
 
----
-
 # Circuit Diagram
 
 <img width="979" height="375" alt="Screenshot 2026-02-04 152257" src="https://github.com/user-attachments/assets/e17829ef-fbf5-467f-9744-f440f6ca1f68" />
-<img width="979" height="375" alt="Screenshot 2026-02-04 152257" src="https://github.com/user-attachments/assets/e17829ef-fbf5-467f-9744-f440f6ca1f68" />
 
----
 OLED bitmap icons were created using <a href = "https://lopaka.app/">Lopaka</a>
