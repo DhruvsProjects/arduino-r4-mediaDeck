@@ -36,4 +36,4 @@ A custom Arduino-based USB media controller featuring Play/Pause, Next, and Prev
 
 <img width="979" height="375" alt="Screenshot 2026-02-04 152257" src="https://github.com/user-attachments/assets/e17829ef-fbf5-467f-9744-f440f6ca1f68" />
 
-OLED bitmap icons were created using <a href = "https://lopaka.app/">Lopaka</a>
+OLED bitmap icons were created using <a href = "https://lopaka.app/" target = "_blank">Lopaka</a>
